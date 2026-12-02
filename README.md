@@ -40,21 +40,22 @@ The sample shows a practical upload-processing workflow that can be used for pro
 
 **Visual Studio Code**
 
-1. Clone or download the repository.
-2. Open the repository folder in Visual Studio Code.
-3. Navigate to the project directory.
+1. Open the cloned repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Ensure you are in the repository root directory, where the `UploaderServer.csproj` file is located.
+4. Restore project dependencies:
 
 ```bash
-cd UploaderServer
 dotnet restore
+```
+
+5. Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-`Pages/Index.razor` - Primary sample page containing the uploader implementation and thumbnail-generation logic.
+6. Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
